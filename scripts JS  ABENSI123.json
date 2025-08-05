@@ -1,0 +1,332 @@
+{
+  "passwords": [
+    "1103624001", "1103624002", "1103624003", "1103624004", "1103624005",
+    "1103624006", "1103624007", "1103624008", "1103624009", "1103624010",
+    "1103624011", "1103624012", "1103624013", "1103624014", "1103624015",
+    "1103624016", "1103624017", "1103624018", "1103624019", "1103624020",
+    "1103624021", "1103624022", "1103624023", "1103624024", "1103624025",
+    "1103624026", "1103624027", "1103624028", "1103624029", "1103624030",
+    "1103624031", "1103624032", "1103624033", "1103624034", "1103624035",
+    "1103624036", "1103624037", "1103624038", "1103624039", "1103624040",
+    "1103624041", "1103624042", "1103624043", "1103624044", "1103624045",
+    "1103624046", "1103624047", "1103624048", "1103624049", "1103624050",
+    "1103624051", "1103624052", "1103624053", "1103624054", "1103624055",
+    "1103624056", "1103624057", "1103624058", "1103624059", "1103624060",
+    "1103624061", "1103624062", "1103624063", "1103624064", "1103624065",
+    "1103624066", "1103624067", "1103624068", "1103624069", "1103624070",
+    "1103624071", "1103624072", "1103624073", "1103624074", "1103624075",
+    "1103624076", "1103624077", "1103624078", "1103624079", "1103624080",
+    "1103624081", "1103624082", "1103624083", "1103624084", "1103624085",
+    "1103624086", "1103624087", "1103624088", "1103624089", "1103624090",
+    "1103624091", "1103624092", "1103624093", "1103624094", "1103624095",
+    "1103624096", "1103624097", "1103624098", "1103624099", "1103624100",
+    "1103624101", "1103624102", "1103624103", "1103624104", "1103624105",
+    "1103624106", "1103624107", "1103624108", "1103624109", "1103624110",
+    "1103624111", "1103624112", "1103624113", "1103624114", "1103624115",
+    "1103624116", "1103624117", "1103624118", "1103624119", "1103624120",
+    "1103624121", "1103624122", "1103624123", "1103624124", "1103624125",
+    "1103624126", "1103624127"
+  ],
+  "students": [
+    {
+      "id": 1,
+      "name": "Ahmad Rizki Pratama",
+      "class": "PKH A",
+      "status": null
+    },
+    {
+      "id": 2,
+      "name": "Siti Nurhaliza",
+      "class": "PKH A",
+      "status": null
+    },
+    {
+      "id": 3,
+      "name": "Muhammad Fadli",
+      "class": "PKH A",
+      "status": null
+    },
+    {
+      "id": 4,
+      "name": "Dewi Sartika",
+      "class": "PKH A",
+      "status": null
+    },
+    {
+      "id": 5,
+      "name": "Budi Santoso",
+      "class": "PKH A",
+      "status": null
+    },
+    {
+      "id": 6,
+      "name": "Rina Maharani",
+      "class": "PKH A",
+      "status": null
+    },
+    {
+      "id": 7,
+      "name": "Andi Wijaya",
+      "class": "PKH A",
+      "status": null
+    },
+    {
+      "id": 8,
+      "name": "Fitri Handayani",
+      "class": "PKH A",
+      "status": null
+    },
+    {
+      "id": 9,
+      "name": "Dedi Kurniawan",
+      "class": "PKH A",
+      "status": null
+    },
+    {
+      "id": 10,
+      "name": "Maya Sari",
+      "class": "PKH A",
+      "status": null
+    },
+    {
+      "id": 11,
+      "name": "Hendra Gunawan",
+      "class": "PKH A",
+      "status": null
+    },
+    {
+      "id": 12,
+      "name": "Lestari Wulandari",
+      "class": "PKH A",
+      "status": null
+    },
+    {
+      "id": 13,
+      "name": "Ridwan Kamil",
+      "class": "PKH A",
+      "status": null
+    },
+    {
+      "id": 14,
+      "name": "Indira Kirana",
+      "class": "PKH A",
+      "status": null
+    },
+    {
+      "id": 15,
+      "name": "Fajar Sidik",
+      "class": "PKH A",
+      "status": null
+    },
+    {
+      "id": 16,
+      "name": "Nurul Aini",
+      "class": "PKH A",
+      "status": null
+    },
+    {
+      "id": 17,
+      "name": "Yusuf Mansur",
+      "class": "PKH A",
+      "status": null
+    },
+    {
+      "id": 18,
+      "name": "Ratna Dewi",
+      "class": "PKH B",
+      "status": null
+    },
+    {
+      "id": 19,
+      "name": "Agus Setiawan",
+      "class": "PKH B",
+      "status": null
+    },
+    {
+      "id": 20,
+      "name": "Putri Amelia",
+      "class": "PKH B",
+      "status": null
+    },
+    {
+      "id": 21,
+      "name": "Rahman Hakim",
+      "class": "PKH B",
+      "status": null
+    },
+    {
+      "id": 22,
+      "name": "Sari Indah",
+      "class": "PKH B",
+      "status": null
+    },
+    {
+      "id": 23,
+      "name": "Bambang Sutrisno",
+      "class": "PKH B",
+      "status": null
+    },
+    {
+      "id": 24,
+      "name": "Laila Majnun",
+      "class": "PKH B",
+      "status": null
+    },
+    {
+      "id": 25,
+      "name": "Joko Widodo",
+      "class": "PKH B",
+      "status": null
+    },
+    {
+      "id": 26,
+      "name": "Ayu Ting Ting",
+      "class": "PKH B",
+      "status": null
+    },
+    {
+      "id": 27,
+      "name": "Danang Pradana",
+      "class": "PKH B",
+      "status": null
+    },
+    {
+      "id": 28,
+      "name": "Sinta Nuriyah",
+      "class": "PKH B",
+      "status": null
+    },
+    {
+      "id": 29,
+      "name": "Rudi Hartono",
+      "class": "PKH B",
+      "status": null
+    },
+    {
+      "id": 30,
+      "name": "Mega Mustika",
+      "class": "PKH B",
+      "status": null
+    },
+    {
+      "id": 31,
+      "name": "Eko Patrio",
+      "class": "PKH B",
+      "status": null
+    },
+    {
+      "id": 32,
+      "name": "Dian Sastro",
+      "class": "PKH B",
+      "status": null
+    },
+    {
+      "id": 33,
+      "name": "Wahyu Hidayat",
+      "class": "PKH B",
+      "status": null
+    },
+    {
+      "id": 34,
+      "name": "Luna Maya",
+      "class": "PKH B",
+      "status": null
+    },
+    {
+      "id": 35,
+      "name": "Bayu Skak",
+      "class": "PKH C",
+      "status": null
+    },
+    {
+      "id": 36,
+      "name": "Raisa Andriana",
+      "class": "PKH C",
+      "status": null
+    },
+    {
+      "id": 37,
+      "name": "Ariel Tatum",
+      "class": "PKH C",
+      "status": null
+    },
+    {
+      "id": 38,
+      "name": "Raffi Ahmad",
+      "class": "PKH C",
+      "status": null
+    },
+    {
+      "id": 39,
+      "name": "Syahrini",
+      "class": "PKH C",
+      "status": null
+    },
+    {
+      "id": 40,
+      "name": "Tulus",
+      "class": "PKH C",
+      "status": null
+    },
+    {
+      "id": 41,
+      "name": "Isyana Sarasvati",
+      "class": "PKH C",
+      "status": null
+    },
+    {
+      "id": 42,
+      "name": "Rizky Febian",
+      "class": "PKH C",
+      "status": null
+    },
+    {
+      "id": 43,
+      "name": "Afgan Syahreza",
+      "class": "MP C",
+      "status": null
+    },
+    {
+      "id": 44,
+      "name": "Maudy Ayunda",
+      "class": "MP C",
+      "status": null
+    },
+    {
+      "id": 45,
+      "name": "Vidi Aldiano",
+      "class": "MP C",
+      "status": null
+    },
+    {
+      "id": 46,
+      "name": "Chelsea Islan",
+      "class": "MP C",
+      "status": null
+    },
+    {
+      "id": 47,
+      "name": "Nicholas Saputra",
+      "class": "MP C",
+      "status": null
+    },
+    {
+      "id": 48,
+      "name": "Dian Pelangi",
+      "class": "MP C",
+      "status": null
+    },
+    {
+      "id": 49,
+      "name": "Ernest Prakasa",
+      "class": "MP C",
+      "status": null
+    },
+    {
+      "id": 50,
+      "name": "Raline Shah",
+      "class": "MP C",
+      "status": null
+    }
+  ]
+}
